@@ -29,3 +29,5 @@ These files can be found in TestDataSets>Publishing
 * Go to D:/home/python364x64/ then do :
 * * `python -m pip install --upgrade pip`
 * * ` FOR /F "delims=~" %f in (D:\home\site\wwwroot\requirements.txt) DO python -m pip install "%f"`
+
+* Set the application timeout according to the instructions found on this page
