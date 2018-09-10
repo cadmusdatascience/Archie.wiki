@@ -23,11 +23,10 @@ Below are the instructions for publishing the application to Azure
 	 web.config  
 	 runtime.txt  
          ptvs_virtualenv_proxy.py
-
-These files can be found in TestDataSets>Publishing
+* * These files can be found in TestDataSets>Publishing
 
 * Go to D:/home/python364x64/ then do :
 * * `python -m pip install --upgrade pip`
 * * ` FOR /F "delims=~" %f in (D:\home\site\wwwroot\requirements.txt) DO python -m pip install "%f"`
 
-* Set the application timeout according to the instructions found on the * [FastCGI timeout](https://github.com/cadmusdatascience/Archie/wiki/FastCGI_timeout) page.
+* Set the application timeout according to the instructions found on the [FastCGI timeout](https://github.com/cadmusdatascience/Archie/wiki/FastCGI_timeout) page.
