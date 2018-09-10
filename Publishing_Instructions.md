@@ -30,4 +30,4 @@ Below are the instructions for publishing the application to Azure
 
 6. Set the application timeout according to the instructions found on the [FastCGI timeout](https://github.com/cadmusdatascience/Archie/wiki/FastCGI_timeout) page.
 
-7. Edit the database connection details in the configurations.py file
+7. Edit the database connection details in the configurations.py file (D:\home\site\wwwroot\OutlookRecommenderService\configurations.py)
