@@ -3,13 +3,13 @@
 Below are the instructions for publishing the application to Azure
 
 1. In Visual Studio:
-   * Right click on project, press Publish
-   * Delete any profile if present
-   * Press start
-   * Go to advanced, select debug, press save
-   * Create new, press publish
-   * Choose a name
-   * Press Create
+   - Right click on project, press Publish
+   - Delete any profile if present
+   - Press start
+   - Go to advanced, select debug, press save
+   - Create new, press publish
+   - Choose a name
+   - Press Create
 
 2. Go to Azure Portal and log in, refresh to see the application
 
