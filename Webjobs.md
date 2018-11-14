@@ -8,8 +8,8 @@ The scripts are stored in ```D:\home\site\wwwroot\App_Data\jobs``` and the logs 
 The script we are using for the training is called ```trainaccounts.sh``` and is stored in OneDrive, ```Technical Notes/Webjobs```.
 
 More information on this topic can be found in the following links:  
+[[https://docs.microsoft.com/en-us/azure/app-service/web-sites-create-web-jobs]]
 [[https://stackoverflow.com/questions/26596968/azure-webjob-timeout-configuration-settings]]  
 [[https://buildazure.com/2017/03/08/azure-functions-vs-web-jobs-how-to-choose/]]
-[[https://docs.microsoft.com/en-us/azure/app-service/web-sites-create-web-jobs]]
 [[https://docs.microsoft.com/en-us/azure/app-service/websites-dotnet-deploy-webjobs]]
 [[https://docs.microsoft.com/en-us/azure/app-service/webjobs-sdk-get-started]]
