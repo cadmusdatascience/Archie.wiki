@@ -24,8 +24,11 @@ If there is no webapp set up for delivery, set a new one up, following the instr
 1. Go to 'Releases'
 2. 'New' > 'New release pipeline'
 3. Select 'Deploy a Python app to Azure App Service and Azure database for MySQL'
-4. In 'Pipeline' > 'Add an Artifact' > 'Source (build pipeline)' select the ci pipeline created in the Continuous Integration step. 
-5. In 'Default version' choose 'Latest'
+4. In 'Pipeline' > 'Add an Artifact'
+    * In 'Source (build pipeline)' select the ci pipeline created in the Continuous Integration step. 
+    * In 'Default version' choose 'Latest'
+    * Press 'Add'
+    * On the new artifact box, enable the 'Continuous Deployment Trigger'
 6. Edit Stage 1
 7. Remove 'Azure MySQL DB Deploy'
 8. In Stage 1
@@ -40,8 +43,7 @@ If there is no webapp set up for delivery, set a new one up, following the instr
 11. Rename the release, by clicking at its name at the top of the screen
 12. Save the release
 13. Go to 'Pipelines' > 'Releases' select the new release and press 'Create a release'
-14. Choose 'Version' and press 'Create
-15. See that everything is released ok.
+14. See that everything is released ok.
 
 # Setting up a new webapp  
 1. In the Azure portal, go to 'App Services'
