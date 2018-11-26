@@ -20,8 +20,27 @@ This page contains instructions about setting a Continuous Integration / Continu
 16. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
 
 # Continuous Delivery
-If there is no webapp set up for delivery, set a new one up, following the instructions at the end of the page  
-1. lskdjflskjd
+If there is no webapp set up for delivery, set a new one up, following the instructions in the 'Setting up a new webapp' section further down.  
+1. Go to 'Releases'
+2. 'New' > 'New release pipeline'
+3. Select 'Deploy a Python app to Azure App Service and Azure database for MySQL'
+4. In 'Pipeline' > 'Add an Artifact' > 'Source (build pipeline)' select the ci pipeline created in the Continuous Integration step. 
+5. Edit Stage 1
+6. Remove 'Azure MySQL DB Deploy'
+7. In Stage 1
+    * Choose Azure Subscription
+    * Choose the web app service name
+    * in 'Python App Framework' Choose Flask
+8. In 'Install Python Extension'
+    * In 'Install Extensions' select Python 3.6.4 x64
+    * Change the 'Display name' accordingly
+9. In 'Deploy Azure App Service'
+    * In 'Package or folder' choose the folder that's one level up from the project's folder (usually called 'dist')
+10. Rename the release, by clicking at its name at the top of the screen
+11. Save the release
+12. Go to 'Pipelines' > 'Releases' select the new release and press 'Create a release'
+13. Choose 'Version' and press 'Create
+14. See that everything is released ok.
 
 # Setting up a new webapp  
 1. In the Azure portal, go to 'App Services'
@@ -35,34 +54,4 @@ If there is no webapp set up for delivery, set a new one up, following the instr
 9. Press Save
 6. Enter Subscription
 7. Select Res
-Below are the instructions for publishing the application to Azure
 
-1. In Visual Studio:
-   - Right click on project, press Publish
-   - Delete any profile if present
-   - Press start
-   - Go to advanced, select debug, press save
-   - Create new, press publish
-   - Choose a name
-   - Press Create
-
-2. Go to Azure Portal and log in, refresh to see the application
-
-3. From Azure Portal select the application then
-   - from Extensions select python version that you need  (Python 3.6.4 x64)
-   - from Application settings make PHP = off ,python=3.4
-
-4. From Advanced Tools select debugging - cmd :
-   - go to home/site/wwwroot/  then upload the following files :  
-	 web.config  
- 	 runtime.txt  
-         ptvs_virtualenv_proxy.py
-   - These files can be found in TechnicalNotes>Publishing
-
-5. Go to D:/home/python364x64/ then do :
-   - `python -m pip install --upgrade pip`
-   - ` FOR /F "delims=~" %f in (D:\home\site\wwwroot\requirements.txt) DO python -m pip install "%f"`
-
-6. Set the application timeout according to the instructions found on the [FastCGI timeout](https://github.com/cadmusdatascience/Archie/wiki/FastCGI_timeout) page.
-
-7. Edit the database connection details in the configurations.py file (D:\home\site\wwwroot\OutlookRecommenderService\configurations.py)
