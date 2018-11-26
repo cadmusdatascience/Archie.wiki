@@ -52,6 +52,4 @@ If there is no webapp set up for delivery, set a new one up, following the instr
 7. Press Create
 8. Go to the Created App service, and from 'Application settings' set 'PHP version' to Off and 'Python Version' to 3.4
 9. Press Save
-6. Enter Subscription
-7. Select Res
 
