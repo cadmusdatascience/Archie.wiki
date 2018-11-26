@@ -1,7 +1,6 @@
 This page contains instructions about setting a Continuous Integration / Continuous Delivery (CICD) pipeline in Azure.
 
-# Continuous Integration 
-
+# Continuous Integration   
 1. Go to Pipelines > Builds
 2. New > New build pipeline
 3. Select the folders to include (map) and those to exclude (cloak) 
@@ -20,9 +19,22 @@ This page contains instructions about setting a Continuous Integration / Continu
 15. Press 'Save & queue'
 16. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
 
+# Continuous Delivery
+If there is no webapp set up for delivery, set a new one up, following the instructions at the end of the page  
+1. lskdjflskjd
 
-
-
+# Setting up a new webapp  
+1. In the Azure portal, go to 'App Services'
+2. Press 'Add'
+3. Choose 'Web App'
+4. Press Create
+5. Enter Name, Subscription and Resource Group
+6. In 'OS' select Windows and in 'Publish' select Code
+7. Press Create
+8. Go to the Created App service, and from 'Application settings' set 'PHP version' to Off and 'Python Version' to 3.4
+9. Press Save
+6. Enter Subscription
+7. Select Res
 Below are the instructions for publishing the application to Azure
 
 1. In Visual Studio:
