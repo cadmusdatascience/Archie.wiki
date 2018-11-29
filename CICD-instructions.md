@@ -16,8 +16,9 @@ This page contains instructions about setting a Continuous Integration / Continu
 12. Disable 'Publish Test Results'
 13. Disable 'Build sdist'
 14. In 'Publish Artifact' insert path to the (top) folder that's being published
-15. Press 'Save & queue'
-16. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
+15. In 'Triggers', enable continuous integration
+16. Press 'Save & queue'
+17. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
 
 # Continuous Delivery
 If there is no webapp set up for delivery, set a new one up, following the instructions in the 'Setting up a new webapp' section further down.  
