@@ -1,26 +1,5 @@
 This page contains instructions about setting a Continuous Integration / Continuous Delivery (CICD) pipeline in Azure.
 
-# Continuous Integration - TFVC  
-1. Go to 'Pipelines > Builds'
-2. Click 'New > New build pipeline'
-3. Select the folders to include (map) and those to exclude (cloak) 
-4. From 'Select a template' choose 'Python package'.
-5. Choose name
-6. In 'Agent pool' choose 'Hosted VS2017'
-7. In 'Build and Test' > 'Multipliers' enter 3.6
-8. In 'Use Python' > Version spec enter 3.6
-9. In 'Install dependencies' > Script enter:  
-        `python -m pip install --upgrade pip && pip install -r requirements.txt`
-10. Disable 'Flake8'
-11. Disable 'pytest'
-12. Disable 'Publish Test Results'
-13. In Use Python set Version spec to 3.6 and change the name accordingly
-14. Disable 'Build sdist'
-14. In 'Publish Artifact' insert path to the (top) folder that's being published
-15. In 'Triggers', enable continuous integration
-16. Press 'Save & queue'
-17. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
-
 # Continuous integration - Git
 1. Go to 'Pipelines' > 'Builds'
 2. Click 'New' > 'New build pipeline'
@@ -50,6 +29,10 @@ This page contains instructions about setting a Continuous Integration / Continu
     - Enable continuous integration
 16. Press 'Save & queue'
 17. Go to 'Pipelines' > 'Builds' and check that the pipeline builds correctly
+
+## Continuous Integration - TFVC  
+For TFVC repositories, repeat the above steps, changing steps 3 and 4 with  
+3. Select the folders to include (map) and those to exclude (cloak) 
 
 # Continuous Delivery
 If there is no webapp set up for delivery, set a new one up, following the instructions in the 'Setting up a new webapp' section further down.  
