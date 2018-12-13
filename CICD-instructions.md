@@ -1,6 +1,6 @@
 This page contains instructions about setting a Continuous Integration / Continuous Delivery (CICD) pipeline in Azure.
 
-# Continuous Integration   
+# Continuous Integration - TFVC  
 1. Go to Pipelines > Builds
 2. New > New build pipeline
 3. Select the folders to include (map) and those to exclude (cloak) 
@@ -14,16 +14,42 @@ This page contains instructions about setting a Continuous Integration / Continu
 10. Disable 'Flake8'
 11. Disable 'pytest'
 12. Disable 'Publish Test Results'
-13. Disable 'Build sdist'
+13. In Use Python set Version spec to 3.6 and change the name accordingly
+14. Disable 'Build sdist'
 14. In 'Publish Artifact' insert path to the (top) folder that's being published
 15. In 'Triggers', enable continuous integration
 16. Press 'Save & queue'
 17. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
 
 # Continuous integration - Git
-Same steps as above, replacing step 3 with  
-3a. Select Azure Repos Git  
-3b. Select Team project, repository and branch  
+1. Go to Pipelines > Builds
+2. New > New build pipeline
+3. Select Azure Repos Git  
+4. Select Team project, repository and branch; Press Continue  
+5. From 'Select a template' choose 'Python package'  
+6. In 'Pipeline':  
+    6a. Choose name  
+    6b. For 'Agent pool' select 'Hosted VS2017'  
+7. In 'Build and Test':  
+    7a. Set 'Multipliers' to 3.6
+8. In Use Python $(python.version)  
+    8a. Set 'Version spec' to 3.6
+9. In 'Install dependencies':
+    9a. Set 'Script' to python -m pip install --upgrade pip && pip install -r requirements.txt  
+    9b. In 'Advanced' set 'Working Directory' to the directory containing the requirements.txt file  
+    9c. Click 'Fail on Standard Error'
+10. Disable 'Flake8'
+11. Disable 'pytest'
+12. Disable 'Publish Test Results'
+13. In 'Use Python >=3.6':  
+    13a. Set 'Version spec' to 3.6  
+14. Disable 'Build sdist'
+14. In 'Publish Artifact':  
+    14a. Set 'Path to publish' to the (top) folder being published
+15. In 'Triggers':  
+    15a. Enable continuous integration
+16. Press 'Save & queue'
+17. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
 
 # Continuous Delivery
 If there is no webapp set up for delivery, set a new one up, following the instructions in the 'Setting up a new webapp' section further down.  
