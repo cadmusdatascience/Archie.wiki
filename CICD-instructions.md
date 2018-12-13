@@ -20,6 +20,11 @@ This page contains instructions about setting a Continuous Integration / Continu
 16. Press 'Save & queue'
 17. Go to 'Pipelines > Builds' and check that the pipeline builds correctly
 
+# Continuous integration - Git
+Same steps as above, replacing step 3 with 
+3a. Select Azure Repos Git
+3b. Select Team project, repository and branch
+
 # Continuous Delivery
 If there is no webapp set up for delivery, set a new one up, following the instructions in the 'Setting up a new webapp' section further down.  
 1. Go to 'Releases'
