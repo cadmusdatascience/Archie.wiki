@@ -1,6 +1,6 @@
 This page contains instructions about setting a Continuous Integration / Continuous Delivery (CICD) pipeline in Azure.
 
-# Continuous integration - Git
+# Continuous integration - Git repo
 1. Go to 'Pipelines' > 'Builds'
 2. Click 'New' > 'New build pipeline'
 3. Select 'Azure Repos Git'  
@@ -30,7 +30,7 @@ This page contains instructions about setting a Continuous Integration / Continu
 16. Press 'Save & queue'
 17. Go to 'Pipelines' > 'Builds' and check that the pipeline builds correctly
 
-## Continuous Integration - TFVC  
+## Continuous Integration - TFVC repo    
 For TFVC repositories, repeat the above steps, changing steps 3 and 4 with  
 3. Select the folders to include (map) and those to exclude (cloak) 
 
