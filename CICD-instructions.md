@@ -40,21 +40,21 @@ If there is no webapp set up for delivery, set a new one up, following the instr
 2. 'New' > 'New release pipeline'
 3. Select 'Deploy a Python app to Azure App Service and Azure database for MySQL'
 4. In 'Pipeline' > 'Add an Artifact'
-    * In 'Source (build pipeline)' select the ci pipeline created in the Continuous Integration step. 
-    * In 'Default version' choose 'Latest'
-    * Press 'Add'
-    * On the new artifact box, enable the 'Continuous Deployment Trigger'
+    - In 'Source (build pipeline)' select the ci pipeline created in the Continuous Integration step. 
+    - In 'Default version' choose 'Latest'
+    - Press 'Add'
+    - On the new artifact box, enable the 'Continuous Deployment Trigger' if necessary
 6. Edit Stage 1
-7. Remove 'Azure MySQL DB Deploy'
-8. In Stage 1
+7. In Stage 1
     * Choose Azure Subscription
     * Choose the web app service name
     * in 'Python App Framework' Choose Flask
-9. In 'Install Python Extension'
+8. In 'Install Python Extension'
     * In 'Install Extensions' select Python 3.6.4 x64
     * Change the 'Display name' accordingly
-10. In 'Deploy Azure App Service'
+9. In 'Deploy Azure App Service'
     * In 'Package or folder' choose the folder that's one level up from the project's folder (usually called 'dist')
+10. Remove 'Azure MySQL DB Deploy'
 11. Rename the release, by clicking at its name at the top of the screen
 12. Save the release
 13. Go to 'Pipelines' > 'Releases' select the new release and press 'Create a release'
